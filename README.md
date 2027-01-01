@@ -85,6 +85,16 @@ Home (navigation) · HR Overview · Department Analysis · Executive Summary · 
 
 Independent portfolio project using a sample dataset. Not affiliated with any company shown.
 
+## Dashboard screenshots
+
+![HR Overview: the headcount and hiring cards (1K employees, average satisfaction 5.50) with employees by department, hires by source and headcount by job title.](screenshots/hr-overview.jpg)
+
+HR Overview: the headcount and hiring cards (1K employees, average satisfaction 5.50) with employees by department, hires by source and headcount by job title.
+
+![Department Analysis: average satisfaction by department, where Engineering is lowest at 5.1, sick days per employee, and the department table behind the ranking.](screenshots/hr-department.jpg)
+
+Department Analysis: average satisfaction by department, where Engineering is lowest at 5.1, sick days per employee, and the department table behind the ranking.
+
 ## Author
 
 **Omar Saad Abu Al-Khair**, Data Analyst · [LinkedIn](https://www.linkedin.com/in/omar-abualkhair) · [Portfolio](https://omar-abualkhair.github.io)
